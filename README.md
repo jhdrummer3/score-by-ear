@@ -1,0 +1,73 @@
+# Score by Ear
+
+Write sheet music with the keyboard, and hear every note, chord and mark spoken. Made for blind and sighted
+musicians alike. It works in the manner of Sibelius, and many keys are the same, but it is a program of its own.
+For Windows, Linux and Android, and it also runs in a web browser.
+
+## What it does
+
+- **Write** notes, chords, rests, dots, triplets, ties and slurs, with two voices on every staff.
+- **34 instruments**, from piano, guitar and singers to strings, woodwinds and brass. Clarinets, trumpets and
+  others are printed with the notes their players read.
+- **Signs**: staccato, accents, fermatas, trills, bowings, dynamics, getting louder and softer, tempo, repeats,
+  first and second endings, D.C., D.S., coda, and rehearsal marks.
+- **Words** to sing in up to four verses, chord symbols, and other words above the notes.
+- **Listen** from any place, one bar, one staff, or everything that sounds at one moment, with its chord name.
+  There is a mixer, a metronome and swing.
+- **Copy, paste, repeat, transpose and undo**, for a few notes or the whole score.
+- **Print** a PDF with real sheet music, for everybody or for one player.
+- **Trade scores with Sibelius** and others, such as MuseScore, Finale and Dorico: open and save MusicXML.
+- **Save** as MIDI, or as a 24-bit WAV sound file.
+
+Three old songs are there to look at and try things on.
+
+## The most important keys
+
+- C, D, E, F, G, A, B: write a note. 0: a rest. 1 to 6: from a thirty-second to a whole note. Period: a dot.
+- Up, Down: one step. With Control: an octave. With Control Shift: half a step. 7, 8, 9: natural, sharp, flat.
+- Shift with 2 to 8, or with a letter: add a note to the chord. Control 3: triplet. J: tie. S: slur.
+- Left, Right: note by note. With Control: bar by bar. Page Up, Page Down: other staffs. N: go to a bar.
+- Shift with the arrows: choose. Control C, X, V, Z, Y: copy, cut, paste, undo, and do again. R: repeat.
+- Space: play from here, or stop. P: from the start. V: read this bar. W: where am I. U: what sounds here.
+- M: marks. Y: dynamics. L: bars and repeats. K: key. T: time. I: instruments. Control L: words to sing.
+- Control S: print and save. Control O: my scores, and open a file.
+
+F1 is help, with all keys. On a phone, use the buttons below the notes.
+
+## Scores from Sibelius
+
+In Sibelius, choose File, Export, MusicXML. Then open that file in My scores. The other way, save as MusicXML
+here, and open that file in Sibelius. Files that end in `.sib` can only be opened by Sibelius itself. When a
+file has something that Score by Ear does not know, it says what it left out.
+
+This version does not have a drum staff, grace notes, more than two voices on one staff, or clefs that change in
+the middle of a piece.
+
+## What speaks
+
+Your screen reader, or the computer's or phone's own voice, or nothing. Large text, high contrast and a picture
+of the music are there too.
+
+Everything is saved by itself, and stays on your device. Score by Ear never uses the internet. It makes all its
+own sounds; there are no recordings in it.
+
+## Install
+
+Every release has:
+
+- Windows: `ScoreByEar-Setup.exe`, or `ScoreByEar-Windows.zip`.
+- Linux: `ScoreByEar-Linux-Installer.sh`. Run `bash ScoreByEar-Linux-Installer.sh`. It works on Arch, Debian,
+  Ubuntu, Fedora and NixOS (Sona).
+- Android: `ScoreByEar.apk`.
+- Web: `ScoreByEar-Web.zip`. Unpack it, and open `index.html`.
+
+## Tests
+
+`node tests/test_core.js` checks writing, copy and paste, undo, the order of repeats, every instrument, and the
+MusicXML, MIDI, WAV and PDF files, on the examples and on many random scores. The other files in `tests` run the
+windows on a hidden screen, and the Linux download on each Linux family.
+
+Copyright (C) 2026 Carol and Josh (jhdrummer3). GNU AGPL version 3 or later.
+
+The music symbols come from the Bravura font, Copyright (c) Steinberg Media Technologies GmbH, under the SIL
+Open Font License; see `www/OFL.txt`. Sibelius is a trademark of Avid. This program is not made by Avid.
