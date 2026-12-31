@@ -290,6 +290,7 @@ class Win {
   onFocus(w) {
     if (!w) return; const c = w._cell; if (c && !this.filling) { SB.landed(this.G, c.zone, c.i); }
     if (this.quiet) return; let node = w; while (node && !(node instanceof Gtk.ComboBoxText) && node.get_parent && !(node.get_parent() instanceof Gtk.Box) && node.get_parent()) node = node.get_parent(); if (node instanceof Gtk.ComboBoxText) w = node;
+    w = w.get_ancestor(Gtk.ComboBoxText) || w;   // in a list, GTK gives the focus to a nameless button inside it
     const acc = w.get_accessible(); let t = acc ? Atk.Object.prototype.get_name.call(acc) || "" : ""; if (w instanceof Gtk.CheckButton) t += w.get_active() ? ", on" : ", off"; if (w instanceof Gtk.ComboBoxText) t += ", " + (w.get_active_text() || ""); if (w instanceof Gtk.Entry) t += ", " + (w.get_text() || "empty");
     if (!t) return; if (this.sounds.cur) this.duck(t); if (this.mode() === "voice") this.speak(t, !this.said);
   }
